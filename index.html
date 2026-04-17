@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Study Hub Pro Max</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>📚 Study Hub</h2>
+    <p>Level Up Your Study 🚀</p>
+
+    <button onclick="showSection('home')">🏠 Home</button>
+    <button onclick="showSection('gpa')">📊 GPA</button>
+    <button onclick="showSection('timer')">⏱ Timer</button>
+    <button onclick="showSection('notes')">📝 Notes</button>
+    <button onclick="showSection('progress')">🎯 Progress</button>
+
+    <button class="theme-btn" onclick="toggleTheme()">🌗 Theme</button>
+  </aside>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="section active">
+      <h1>Welcome to Study Hub ✨</h1>
+      <p>Your Smart Productivity System</p>
+
+      <div class="cards">
+        <div class="card">📊 GPA Tracking</div>
+        <div class="card">⏱ Focus Timer</div>
+        <div class="card">📝 Smart Notes</div>
+      </div>
+    </section>
+
+    <!-- GPA -->
+    <section id="gpa" class="section">
+      <h1>GPA Calculator 🎓</h1>
+      <div id="subjects"></div>
+      <button onclick="addSubject()">➕ Add Subject</button>
+      <button onclick="calculateGPA()">Calculate GPA</button>
+      <h2 id="gpaResult"></h2>
+    </section>
+
+    <!-- TIMER -->
+    <section id="timer" class="section">
+      <h1>Pomodoro Timer ⏱</h1>
+      <p id="time">25:00</p>
+      <button onclick="startTimer()">Start</button>
+      <button onclick="resetTimer()">Reset</button>
+    </section>
+
+    <!-- NOTES -->
+    <section id="notes" class="section">
+      <h1>Notes 📝</h1>
+      <textarea id="noteBox"></textarea>
+      <button onclick="saveNotes()">Save</button>
+      <p id="saved"></p>
+    </section>
+
+    <!-- PROGRESS -->
+    <section id="progress" class="section">
+      <h1>Study Progress 🎯</h1>
+
+      <input type="number" id="studyHours" placeholder="Hours studied today">
+      <button onclick="updateProgress()">Update</button>
+
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+
+      <p id="progressText"></p>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
